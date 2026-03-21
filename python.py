@@ -164,16 +164,74 @@
 # print(sum)
 
 # ! Pair of given sum
-def pairTwoSum(k, arr):
-    obj = {}    
-    count = 0
-    for i in arr:
-        value = k - i
-        if value in obj:
-            count += 1
-        obj[i] = 1
-    return count
+# def pairTwoSum(k, arr):
+#     obj = {}    
+#     count = 0
+#     for i in arr:
+#         value = k - i
+#         if value in obj:
+#             count += 1
+#         obj[i] = 1
+#     return count
 
-k = int(input())
-arr = list(map(int, input().split()))
-print(pairTwoSum(k, arr))
+# k = int(input())
+# arr = list(map(int, input().split()))
+# print(pairTwoSum(k, arr))
+
+# def validString(s):
+#     if s.isupper():
+#         return True
+#     if s.islower():
+#         return True
+#     if s[0].isupper() and s[1::].islower():
+#         return True
+#     return False
+
+# s = input()
+# print(validString(s))
+
+
+# def minDeletionSize(strs):
+#     count = 0
+#     n = len(strs)
+#     m = len(strs[0])
+
+#     for col in range(m):
+#         for row in range(1, n):
+#             if strs[row][col] < strs[row - 1][col]:
+#                 count += 1
+#                 break 
+
+#     return count
+
+
+
+# strs = input().split()
+# print(minDeletionSize(strs))
+
+# def countSubstrings(s):
+#     count = 0
+#     current = 0
+
+#     for ch in s:
+#         if ch == '1':
+#             current += 1
+#             count += current
+#         else:
+#             current = 0
+
+#     return count
+
+# s = input()
+# print(countSubstrings(s))
+
+
+import math
+
+def bulbSwitch(n):
+    return int(math.sqrt(n))
+
+
+# Input
+n = int(input())
+print(bulbSwitch(n))
