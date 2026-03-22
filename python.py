@@ -165,7 +165,7 @@
 
 # ! Pair of given sum
 # def pairTwoSum(k, arr):
-#     obj = {}    
+#     obj = {}
 #     count = 0
 #     for i in arr:
 #         value = k - i
@@ -200,10 +200,9 @@
 #         for row in range(1, n):
 #             if strs[row][col] < strs[row - 1][col]:
 #                 count += 1
-#                 break 
+#                 break
 
 #     return count
-
 
 
 # strs = input().split()
@@ -227,6 +226,7 @@
 
 
 import math
+
 
 def bulbSwitch(n):
     return int(math.sqrt(n))
